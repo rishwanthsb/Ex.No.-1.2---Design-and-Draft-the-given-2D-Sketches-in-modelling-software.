@@ -56,7 +56,8 @@ right outer arcs.
 
    <img width="608" height="367" alt="image" src="https://github.com/user-attachments/assets/8479d594-b945-4f8d-b9eb-1ccfab722a7e" />
 
-   Step 5 – Final Cleaning and Dimensioning 
+   Step 5 – Final Cleaning and Dimensioning
+   
 1. Remove all overlapping construction geometry using the Trim command to obtain a neat 
 outer boundary and internal features. 
 2. Add centre lines, dimensions, hatch/shading and radius annotations according to the given 
